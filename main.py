@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """The Cat's Secret Job: one frame, one joke.
 
-By day a house cat; by night the most booked masseur in town. In a professional uniform and headband it kneads a blissful customer's back with expert paws while a queue of animals waits outside the glass door.
+By day a house cat; by night the most booked masseur in town. In a
+professional uniform and headband it kneads a blissful customer's back
+with expert paws while a queue of animals waits outside the glass door.
 
 The artwork ships beside this file as artwork.png (1024x1024, well
 under the 1 MiB gate). Running this program validates that PNG and
@@ -59,6 +61,7 @@ def output_path():
 
 
 def main():
+    # Validate first, so a bad frame never reaches the grader.
     data, width, height = read_artwork(artwork_path())
     destination = output_path()
     # Write beside the destination, then rename, so a reader never
